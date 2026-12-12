@@ -15,6 +15,7 @@ Machine learning project that predicts whether a flight will arrive 15 or more m
 Precision, recall and F1 are for the delayed class. Schedule-only features limit precision, because weather and the previous flight's delay are not available.
 
 ## Live demo
+https://airline-delay-prediction-ihobzfnzyevzbzyytm8coy.streamlit.app/
 
 
 ## Run locally
